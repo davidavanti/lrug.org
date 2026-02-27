@@ -79,7 +79,9 @@ february:
       - type: video
         title: LRUG February 2026 - David Smith - Junior Developeres need your help
         url: https://assets.lrug.org/videos/2026/february/david-smith-junior-developers-need-your-help-lrug-feb-2026.mp4
-
+      - title: "Blog post"
+        url: "https://open.substack.com/pub/davidrec/p/the-junior-developer-crisis?r=2xxv7&utm_campaign=post&utm_medium=web"
+        
   managing-a-job-search-efficiently:
     title: Managing a job search efficiently
     speaker:
